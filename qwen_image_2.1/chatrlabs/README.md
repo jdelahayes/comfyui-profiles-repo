@@ -1,11 +1,46 @@
-# Qwen Image 2.1 Uncensored Omni (ChatR Labs), GGUF workflow
+# Qwen Image 2.1 Uncensored Omni (ChatR Labs) workflows
 
-`chatrlabs_qwen_image_2.1_uncensored_gguf.json` is a copy of the
-[ChatR Labs](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized)
-text to image example workflow (`workflow_example.json`: BF16 transformer, INT8 text encoder,
-BF16 VAE, verified by ChatR Labs with ComfyUI 0.39.0), for the GGUF builds of the
-`chatrlabs-qwen_image_2.1-uncensored` profile. The original workflow is installed by every
-variant of the profile, unchanged, as `chatrlabs_qwen_image_2.1_uncensored_t2i.json`.
+## ChatR Labs workflows
+
+Copies of the [ChatR Labs](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized)
+example workflows ([`ComfyUI_workflows/`](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized/tree/main/ComfyUI_workflows)),
+on the merged model (step 90000), `euler` / `simple` with `ModelSamplingFlux` (dynamic shift without
+terminal stretch) and `QwenImage21Cache`, about 1 MP:
+- `chatrlabs_qwen_image_2.1_uncensored_35step_t2i.json`: text to image, 35 steps, CFG 5;
+- `chatrlabs_qwen_image_2.1_uncensored_35step_i2i.json`: image editing, 35 steps, CFG 5 (output size
+  computed from the reference image's aspect ratio, about 1 MP);
+- `chatrlabs_qwen_image_2.1_uncensored_turbo_t2i.json`: text to image with the
+  [Turbo LoRA](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1)
+  (`chatrlabs-omni-turbo-8step-fp32.safetensors`, DMD distillation, rank 64, strength 1.0), 8 steps,
+  CFG 1, about 6 to 7× faster;
+- `chatrlabs_qwen_image_2.1_uncensored_turbo_i2i.json`: image editing with the Turbo LoRA, 8 steps, CFG 1.
+
+Changes:
+- the model is the INT8 ConvRot one (`qwen-image-2.1-step90000-INT8-ConvRot-comfy.safetensors`, default
+  variant of the profile) instead of the BF16 safetensors, and the text encoder is the int8 one
+  (`qwen3vl_8b_int8_convrot.safetensors`, `qwen_image_2.1-common[int8]`) instead of the bf16 one; the
+  images are therefore not bit-identical to the upstream examples;
+- the models are referenced in their family subfolder, where the profiles install them
+  (`diffusion_models/qwen_image_2.1/chatrlabs/`, `loras/qwen_image_2.1/chatrlabs/`,
+  `text_encoders/qwen_image_2.1/`, `vae/qwen_image_2.1/`), with their download links;
+- in `turbo_t2i`, the Turbo LoRA is referenced by its published name instead of its training name
+  (`qwen21_s90000_dmd_v2-iter600_student_r64.safetensors`, same LoRA);
+- in the image editing workflows, `LoadImage` points to ComfyUI's `example.png` instead of `woman.png`
+  (not installed by the profile; [download it](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized/blob/main/ComfyUI_workflows/woman.png)
+  or load a portrait for the saved prompt);
+- node titles translated from Chinese, seed 42 (randomize), output prefixes
+  `chatrlabs_qwen_image_2.1_<35step|turbo>_<t2i|i2i>`;
+- a "Workflow profiles" node (comfyui-profiles) declares the profile the workflows need:
+  `chatrlabs-qwen_image_2.1-uncensored[int8]`, with this repository's `profiles.json` as source, and a note.
+
+The Turbo LoRA also works on the other builds (FP8, NVFP4, GGUF, BF16): pick their file in the loader.
+
+## GGUF workflows
+
+`chatrlabs_qwen_image_2.1_uncensored_gguf.json` is a copy of the former ChatR Labs text to image
+example workflow (`workflow_example.json`, removed from their repository since: BF16 transformer,
+INT8 text encoder, BF16 VAE, verified by ChatR Labs with ComfyUI 0.39.0), for the GGUF builds of the
+`chatrlabs-qwen_image_2.1-uncensored` profile.
 
 Changes:
 - `UNETLoader` replaced by `Unet Loader (GGUF)` ([ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF),
@@ -31,6 +66,8 @@ feeds the `KSampler`; resolution 1024 (pixel budget, image_1's aspect ratio is k
 prompt using `<image1>`, and a note on extra references (image_2 to image_10). Same models and
 settings as the text to image workflow.
 
+## Omni LoRA v0.1 on the base model
+
 `qwen_image_2.1_chatrlabs_lora_t2i.json` is the same text to image workflow on the base model
 with the [Omni LoRA v0.1](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1)
 (rank 128, step 32000): `UNETLoader` on `qwen_image_2.1/qwen_image_2.1_int8_convrot.safetensors`
@@ -40,8 +77,8 @@ with the [Omni LoRA v0.1](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncens
 the base model, plus the LoRA and the shared items of the ChatR Labs profile without a merged
 model. Do not use the LoRA on the merged models, which already include step 90000.
 
-Settings kept: 35 steps, CFG 5, `er_sde` / `simple`, negative prompt `" "` (a single space: an
-empty one disables true CFG), `QwenImage21Cache`.
+Settings kept in these three workflows: 35 steps, CFG 5, `er_sde` / `simple`, negative prompt
+`" "` (a single space: an empty one disables true CFG), `QwenImage21Cache`.
 
-The weights and the workflow are under the Qwen Research License Agreement (non-commercial
+The weights and the workflows are under the Qwen Research License Agreement (non-commercial
 research and evaluation), copied in `LICENSE.upstream`.
