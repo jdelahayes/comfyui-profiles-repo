@@ -825,7 +825,11 @@
       "widgets_values": [
         "moss-image[w4a8]",
         "https://github.com/jdelahayes/comfyui-profiles-repo/raw/refs/heads/main/profiles.json"
-      ]
+      ],
+      "widgets_values_named": {
+        "profiles": "moss-image[w4a8]",
+        "source": "https://github.com/jdelahayes/comfyui-profiles-repo/raw/refs/heads/main/profiles.json"
+      }
     }
   ],
   "links": [

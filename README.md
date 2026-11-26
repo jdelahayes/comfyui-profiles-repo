@@ -85,7 +85,7 @@ blocks for the others.
 | `flux2-klein-4b-all` | `flux2-klein-4b` + `flux2-klein-base-4b` in bf16, with the text to image template comparing them | 24.1 GB |
 | `flux3-klein` | FLUX.3 [klein] distilled: text to image, edit with up to 10 references | int8 (17.7 GB), nvfp4 (17.2 GB), bf16 (39.1 GB) |
 | `flux3-klein-base` | FLUX.3 [klein] Base, not distilled | int8 (17.7 GB), nvfp4 (17.2 GB), bf16 (39.1 GB) |
-| `moss-image` | MOSS-Image SFT: text to image, with bounding boxes, and image edit (edit LoRA) | w4a8 (13.6 GB), int8 (16.0 GB), bf16 (30.4 GB) |
+| `moss-image` | MOSS-Image SFT: text to image, with bounding boxes, image edit (edit LoRA), color and depth control (control LoRA, MoGe 3 depth estimation) | w4a8 (16.5 GB), int8 (18.9 GB), bf16 (33.2 GB) |
 | `moss-image-base` | MOSS-Image Base | w4a8 (13.3 GB), int8 (15.7 GB), bf16 (30.1 GB) |
 | `ausboss-moss-image` | MOSS-Image workflow by AusBoss: speed LoRAs, SeedVR2, AusBoss nodes, without the base model (with `moss-image[int8]`) | 6.3 GB |
 | `seedvr2` | SeedVR2 3B int8 and its VAE: 2x upscale of the AusBoss workflows | 4.0 GB |
