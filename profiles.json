@@ -496,18 +496,20 @@
       ]
     },
     "moss-image": {
-      "description": "MOSS-Image SFT (OpenMOSS-Team/MOSS-Image-SFT) ; w4a8 : modèle int8 et text encoder w4a8 (configuration des workflows officiels).",
-      "size": {"w4a8": "13,3 Go", "int8": "15,7 Go", "bf16": "30,1 Go"},
+      "description": "MOSS-Image SFT (OpenMOSS-Team/MOSS-Image-SFT), avec la LoRA d'édition d'image (chinoll/Moss-Image-Edit, rang 64) ; w4a8 : modèle int8 et text encoder w4a8 (configuration des workflows officiels).",
+      "size": {"w4a8": "13,6 Go", "int8": "16,0 Go", "bf16": "30,4 Go"},
       "extends": ["moss-image-common"],
       "variants": ["w4a8", "int8", "bf16"],
       "default_variant": "w4a8",
       "models": [
         {"variant": ["w4a8", "int8"], "type": "diffusion_models/moss-image", "hf": "Comfy-Org/MOSS-Image", "file": "diffusion_models/moss_image_sft_int8_convrot.safetensors", "size": 5413698958, "sha256": "b4d1475bc7eeffd7b809e82ea13a1fba1fb85c4e18365af3813722faa5c0fe4f"},
-        {"variant": "bf16", "type": "diffusion_models/moss-image", "hf": "Comfy-Org/MOSS-Image", "file": "diffusion_models/moss_image_sft_bf16.safetensors", "size": 10164655808, "sha256": "f96738d8116d78b7316b57c663d8c98591ddafab7488f48e3099b7655e34ab6f"}
+        {"variant": "bf16", "type": "diffusion_models/moss-image", "hf": "Comfy-Org/MOSS-Image", "file": "diffusion_models/moss_image_sft_bf16.safetensors", "size": 10164655808, "sha256": "f96738d8116d78b7316b57c663d8c98591ddafab7488f48e3099b7655e34ab6f"},
+        {"type": "loras/moss-image", "hf": "Comfy-Org/MOSS-Image", "file": "loras/moss_image_edit_lora_rank_64_bf16.safetensors", "size": 297382216, "sha256": "17a48b8c605dcffdedb92a2b887d18cf316505be90802717669fb6556098dcdf"}
       ],
       "workflows": [
         {"github": "jdelahayes/comfyui-profiles-repo", "file": "moss/image_moss_image_t2i.json", "size": 60673},
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "moss/image_moss_image_t2i_bboxes.json", "size": 75251}
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "moss/image_moss_image_t2i_bboxes.json", "size": 75251},
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "moss/image_moss_image_edit.json", "size": 30240}
       ]
     },
     "moss-image-base": {
