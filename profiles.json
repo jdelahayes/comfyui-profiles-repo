@@ -318,19 +318,23 @@
     },
 
     "krea2-style-edit": {
-      "description": "Krea 2 Turbo : transfert de style par édition, cohérent avec l'image source (visage, expression, pose, cadrage) : LoRA Krea 2 Identity Edit v1.2 (conradlocke) et nodes comfyui-krea2edit, consigne de style écrite par Generate Text à partir d'une image de référence ; avec son workflow.",
-      "size": {"int8": "20,7 Go", "fp8": "20,7 Go", "bf16": "37,5 Go"},
-      "extends": ["krea2-turbo"],
-      "variants": ["int8", "fp8", "bf16"],
-      "default_variant": "int8",
+      "description": "Krea 2 (Kreation v4b, Adel_AI) : transfert de style par édition, cohérent avec l'image source (visage, expression, pose, cadrage) : LoRA Krea 2 Identity Edit v1.2 (conradlocke) et nodes comfyui-krea2edit, consigne de style écrite par Generate Text à partir d'une image de référence, LoRAs d'illustration d'Adel_AI (KreaKoria active), Krea2T-Enhancer ; avec son workflow.",
+      "size": "21,6 Go",
+      "extends": ["krea2-common", "qwen3vl-4b[int8]"],
       "models": [
-        {"type": "loras/krea2/conradlocke", "hf": "conradlocke/krea2-identity-edit", "file": "krea2_identity_edit_v1_2.safetensors", "size": 1828256432, "sha256": "6adf9a69cc9502d286db7b69964d37da7e9cfe4b05b4d004bc275f087d3fd3cf"}
+        {"type": "diffusion_models/krea2/adel_ai", "civitai": "3377061", "civitai_file": "3266135", "name": "Kreation_v4b_int8_convrot.safetensors", "size": 13491923224, "sha256": "1c84bb547a6e9db11ff0b74b09288ec166f29b064cd6f99329b892f4bb94d915"},
+        {"type": "loras/krea2/conradlocke", "hf": "conradlocke/krea2-identity-edit", "file": "krea2_identity_edit_v1_2.safetensors", "size": 1828256432, "sha256": "6adf9a69cc9502d286db7b69964d37da7e9cfe4b05b4d004bc275f087d3fd3cf"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3225297", "name": "KreaKoria_E10.safetensors", "size": 228588904, "sha256": "300c5c051118df15bcb464904bf7c69d4f74b620853548d66b3d15ce210ef18b"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3365684", "name": "KreaFactory_v2.safetensors", "size": 228615552, "sha256": "94849d52bc0b9868b470c87664815df8c37ca4abbd821d28a90a76b8daae538c"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3390142", "name": "KreaDufour_E8.safetensors", "size": 228588968, "sha256": "53372fba4662f1c4b1fb8e84648c9068fd6b05ebf60438a493a7262ffff07ce0"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3180823", "name": "KreaSam_E10.safetensors", "size": 228588904, "sha256": "d48ab4b79a462bf413e4ba856bdb32485e142795622ac7df2ace6d9524b8245b"}
       ],
       "custom_nodes": [
-        {"git": "https://github.com/lbouaraba/comfyui-krea2edit.git"}
+        {"git": "https://github.com/lbouaraba/comfyui-krea2edit.git"},
+        {"git": "https://github.com/capitan01R/ComfyUI-Krea2T-Enhancer.git"}
       ],
       "workflows": [
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit.json", "size": 16799}
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit.json", "size": 37975}
       ]
     },
 
