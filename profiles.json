@@ -350,7 +350,7 @@
         {"git": "https://github.com/Fannovel16/comfyui_controlnet_aux.git"}
       ],
       "workflows": [
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit_controlnet.json", "size": 42783}
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit_controlnet.json", "size": 32500}
       ]
     },
 

@@ -45,3 +45,7 @@ Control LoRA and the [comfyui-krea2-controlnet](https://github.com/facok/comfyui
 nodes, between the LoRAs and the edit patch. Lower the Control LoRA strength if the style is
 flattened too much; bypass the Control LoRA and Control Apply nodes to go back to the workflow
 without ControlNet.
+
+Its other settings differ from `krea2_style_edit.json`: `ref_boost` 6, scheduler `simple`, and a
+system prompt that no longer asks Generate Text to end the instruction with "Keep the same
+person, face, pose, expression, hair and composition." (the previous one is kept in a note).
