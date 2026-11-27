@@ -32,3 +32,16 @@ kept:
   `style_strength` 1.5);
 - the official `krea2_style_reference` LoRA (`krea2-styles`) used as image to image (denoise
   0.6-0.75, style image as reference latent): neither the style nor the face.
+
+## With a depth ControlNet
+
+`krea2_style_edit_controlnet.json` (profile `krea2-style-edit-controlnet`) is `krea2_style_edit.json`
+with the depth ControlNet block of Adel_AI's workflow (embedded in the samples of the illustration
+LoRAs): the depth map of the source (Depth Anything V2 Large, from
+[comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux), which downloads it
+on first use) is encoded with the VAE (`grayscale`, `per_image_minmax`, at the size of the
+latent) and applied with the [Patil](https://huggingface.co/Patil/Krea-2-depth-controlnet) depth
+Control LoRA and the [comfyui-krea2-controlnet](https://github.com/facok/comfyui-krea2-controlnet)
+nodes, between the LoRAs and the edit patch. Lower the Control LoRA strength if the style is
+flattened too much; bypass the Control LoRA and Control Apply nodes to go back to the workflow
+without ControlNet.

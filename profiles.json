@@ -338,6 +338,22 @@
       ]
     },
 
+    "krea2-style-edit-controlnet": {
+      "description": "krea2-style-edit + ControlNet depth : la carte de profondeur de l'image source (Depth Anything V2, comfyui_controlnet_aux) fixe les formes, avec la Control LoRA depth de Patil et les nodes comfyui-krea2-controlnet (facok) ; avec son workflow.",
+      "size": "22,5 Go",
+      "extends": ["krea2-style-edit"],
+      "models": [
+        {"type": "loras/krea2/patil", "hf": "Patil/Krea-2-depth-controlnet", "file": "depth-control-lora.safetensors", "size": 861995928, "sha256": "fb80547ed79b47c1e3fea7bb9d36297e3917b2115fab6700ca1501350f9f483c"}
+      ],
+      "custom_nodes": [
+        {"git": "https://github.com/facok/comfyui-krea2-controlnet.git"},
+        {"git": "https://github.com/Fannovel16/comfyui_controlnet_aux.git"}
+      ],
+      "workflows": [
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit_controlnet.json", "size": 42783}
+      ]
+    },
+
     "flux2-vae": {
       "description": "VAE FLUX.2, partagé par FLUX.2 [klein], FLUX.3 [klein], MOSS-Image et Fibo 2.0 (même fichier, sha256) : un seul exemplaire dans vae/flux2/.",
       "size": "336,2 Mo",
