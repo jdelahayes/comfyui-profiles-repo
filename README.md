@@ -136,6 +136,7 @@ which is what the workflows declare.
 | [`flux2/klein/alissonerdx_bfs/`](flux2/klein/alissonerdx_bfs/) | `alissonerdx-bfs[flux2-klein-4b]`, `alissonerdx-bfs[flux2-klein-9b]` (with `flux2-klein-4b[fp8]`, `flux2-klein-9b[fp8]`) | BFS workflows by Alissonerdx (MIT) |
 | [`krea2/alissonerdx_bfs/`](krea2/alissonerdx_bfs/) | `alissonerdx-bfs[krea2]` (with `krea2-turbo[int8]`) | BFS workflows by Alissonerdx (MIT) |
 | [`krea2/style_transfer/`](krea2/style_transfer/) | `krea2-style-edit`, `krea2-style-edit-controlnet` | Style transfer by editing (Kreation v4b, Krea 2 Identity Edit LoRA, consistent with the source), optionally with a depth ControlNet |
+| [`krea2/ostris/`](krea2/ostris/) | `krea2-styles` | Ostris template for the Krea 2 style reference LoRA (MIT) |
 | [`krea2/`](krea2/) | `krea2-heretic` (declared in the workflow, not installed by the profile) | Krea 2 text to image (ThinkingLLM + ClownSharkSampler) |
 
 In the copies of official workflows, the models are referenced in their family subfolder; each

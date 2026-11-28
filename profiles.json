@@ -286,6 +286,9 @@
       ],
       "custom_nodes": [
         {"git": "https://github.com/ostris/ComfyUI-Krea2-Ostris-Edit.git"}
+      ],
+      "workflows": [
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/ostris/krea2_ostris_style_reference.json", "size": 15334}
       ]
     },
 
