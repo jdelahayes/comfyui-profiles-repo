@@ -75,7 +75,7 @@ blocks for the others.
 | `qwen3.5-9b` | Qwen3.5-9B text encoder shared by MOSS-Image and MiniMax H3 Image (prompt enhancer), in `text_encoders/qwen3.5/` | w4a8 (7.3 GB), int8 (9.7 GB), bf16 (19.3 GB) |
 | `krea2-turbo` | Krea 2 Turbo | int8 (18.9 GB), fp8 (18.9 GB), bf16 (35.7 GB) |
 | `krea2-raw` | Krea 2 Raw + turbo LoRA | int8 (19.3 GB), fp8 (19.4 GB), bf16 (36.1 GB) |
-| `krea2-styles` | Krea 2 Turbo + 10 official style LoRAs | int8 (23.5 GB), fp8 (23.6 GB), bf16 (40.3 GB) |
+| `krea2-styles` | Krea 2 Turbo + 10 official style LoRAs, including Ostris style_reference (with ComfyUI-Krea2-Ostris-Edit) | int8 (23.5 GB), fp8 (23.6 GB), bf16 (40.3 GB) |
 | `krea2-heretic` | Krea 2 Turbo + uncensored text encoders and LoRAs | int8 (33.7 GB), fp8 (23.8 GB), bf16 (40.6 GB) |
 | `krea2-loras-purplelady` | Krea 2 Turbo + [purplelady](https://civitai.com/user/purplelady)'s LoRAs | int8 (20.2 GB), fp8 (20.3 GB), bf16 (37.0 GB) |
 | `krea2-style-edit` | Style transfer by editing, consistent with the source (face, expression, pose, framing): Kreation v4b ([Adel_AI](https://civitai.com/user/Adel_AI)), Krea 2 Identity Edit LoRA and comfyui-krea2edit nodes, style instruction written by Generate Text from a reference image, Adel_AI illustration LoRAs, Krea2T-Enhancer, with its workflow (comfyui-profiles ≥ 0.15) | 21.6 GB |

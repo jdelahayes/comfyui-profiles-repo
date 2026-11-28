@@ -267,7 +267,7 @@
     },
 
     "krea2-styles": {
-      "description": "Krea 2 Turbo + 10 official LoRAs.",
+      "description": "Krea 2 Turbo + 10 official LoRAs, including the Ostris style_reference LoRA (with its ComfyUI-Krea2-Ostris-Edit nodes).",
       "size": {"int8": "23,5 Go", "fp8": "23,6 Go", "bf16": "40,3 Go"},
       "extends": ["krea2-turbo"],
       "variants": ["int8", "fp8", "bf16"],
@@ -283,6 +283,9 @@
         {"type": "loras/krea2/style", "hf": "Comfy-Org/Krea-2", "file": "loras/krea2_style_reference.safetensors", "size": 457111760, "sha256": "f50df5a9e62e4be8aa926a63dd5bb1a64770c4004f763c1208007ae13daa82b8"},
         {"type": "loras/krea2/style", "hf": "Comfy-Org/Krea-2", "file": "loras/krea2_sunsetblur.safetensors", "size": 469291992, "sha256": "194abdd531ca190d32799f26ab5bab634aa5ba3f07b7a60ffb282657db8bf3a0"},
         {"type": "loras/krea2/style", "hf": "Comfy-Org/Krea-2", "file": "loras/krea2_vintagetarot.safetensors", "size": 469291992, "sha256": "8cca96c56658fb3ac5269f9ef2245bd07cbf1b7a189f517c8763470bb1385f9f"}
+      ],
+      "custom_nodes": [
+        {"git": "https://github.com/ostris/ComfyUI-Krea2-Ostris-Edit.git"}
       ]
     },
 
