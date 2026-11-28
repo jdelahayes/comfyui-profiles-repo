@@ -16,7 +16,8 @@ Written for this repository:
   denoise 1 (10 steps, cfg 1, er_sde, beta57);
 - LoRAs in a Pixaroma LoRA loader: the identity edit LoRA and the illustration LoRAs of
   [Adel_AI](https://civitai.com/user/Adel_AI) (KreaKoria on; KreaFactory, KreaDufour, KreaSam
-  off, to switch on as needed); their trigger words are put before the instruction;
+  off, to switch on as needed; the profile installs the 12 LoRAs of `krea2-loras-adel_ai`, so
+  the others can be added to the loader); their trigger words are put before the instruction;
 - the style comes through the instruction: a **Generate Text** node (Krea 2's Qwen3-VL text
   encoder, thinking on) looks at the style image and writes "Restyle this photo as ... Keep the
   same person, face, pose, expression, hair and composition."; to write or retouch it, disconnect

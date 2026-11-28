@@ -323,17 +323,33 @@
       ]
     },
 
+    "krea2-loras-adel_ai": {
+      "description": "LoRAs Krea 2 d'illustration d'Adel_AI (https://civitai.com/user/Adel_AI) : Cubism, Damos, Dufour, Factory, French, Klee, Koria, Richard, Sam, Sketching, Smoker, Smook.",
+      "size": "2,7 Go",
+      "extends": ["comfyui-common"],
+      "models": [
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3463943", "name": "KreaCubism.safetensors", "size": 228588960, "sha256": "eb244eecbf8fc65499e6c4c7eeb1328995580262f11bd4ceddaa2eeba1187e02"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3258407", "name": "KreaDamos.safetensors", "size": 228588904, "sha256": "f134fec86450afbaab347885e58a18df272df2f071bd85513089f722965ec81c"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3390142", "name": "KreaDufour_E8.safetensors", "size": 228588968, "sha256": "53372fba4662f1c4b1fb8e84648c9068fd6b05ebf60438a493a7262ffff07ce0"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3365684", "name": "KreaFactory_v2.safetensors", "size": 228615552, "sha256": "94849d52bc0b9868b470c87664815df8c37ca4abbd821d28a90a76b8daae538c"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3482933", "name": "KreaFrench.safetensors", "size": 228600704, "sha256": "29bf21eb32871df0b945414e2470cfc39af463d52f180000404ec69aee387f9b"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3400480", "name": "KreaKlee.safetensors", "size": 228588960, "sha256": "7a91ef532e0e435a60711b70713ac52f8f3baab4bb6f190b2a42df25669ac493"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3225297", "name": "KreaKoria_E10.safetensors", "size": 228588904, "sha256": "300c5c051118df15bcb464904bf7c69d4f74b620853548d66b3d15ce210ef18b"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3286499", "name": "KreaRichard.safetensors", "size": 228588904, "sha256": "845b90d1b62912a9e1875a1f4df42913d57c655cb2ea61b7ed417ea9200ea68c"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3180823", "name": "KreaSam_E10.safetensors", "size": 228588904, "sha256": "d48ab4b79a462bf413e4ba856bdb32485e142795622ac7df2ace6d9524b8245b"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3316359", "name": "KreaSketching_V2c.safetensors", "size": 228588960, "sha256": "0d324e5910d1d7453e91eee8f7935b95b5184d7bd06610671c91140077303323"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3295373", "name": "KreaSmoker.safetensors", "size": 228588904, "sha256": "01c4bf27ac3ee02678bf0f41693b4595c20d9830eba04bfefe5e3d5e7890caa1"},
+        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3436843", "name": "KreaSmook.safetensors", "size": 228588968, "sha256": "31765adb0356baa6e436c1e9a930726701d2fd1a86b8f1cfffa95a3b2070b96f"}
+      ]
+    },
+
     "krea2-style-edit": {
       "description": "Krea 2 (Kreation v4b, Adel_AI) : transfert de style par édition, cohérent avec l'image source (visage, expression, pose, cadrage) : LoRA Krea 2 Identity Edit v1.2 (conradlocke) et nodes comfyui-krea2edit, consigne de style écrite par Generate Text à partir d'une image de référence, LoRAs d'illustration d'Adel_AI (KreaKoria active), Krea2T-Enhancer ; avec son workflow.",
-      "size": "21,6 Go",
-      "extends": ["krea2-common", "qwen3vl-4b[int8]"],
+      "size": "23,4 Go",
+      "extends": ["krea2-common", "qwen3vl-4b[int8]", "krea2-loras-adel_ai"],
       "models": [
         {"type": "diffusion_models/krea2/adel_ai", "civitai": "3377061", "civitai_file": "3266135", "name": "Kreation_v4b_int8_convrot.safetensors", "size": 13491923224, "sha256": "1c84bb547a6e9db11ff0b74b09288ec166f29b064cd6f99329b892f4bb94d915"},
-        {"type": "loras/krea2/conradlocke", "hf": "conradlocke/krea2-identity-edit", "file": "krea2_identity_edit_v1_2.safetensors", "size": 1828256432, "sha256": "6adf9a69cc9502d286db7b69964d37da7e9cfe4b05b4d004bc275f087d3fd3cf"},
-        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3225297", "name": "KreaKoria_E10.safetensors", "size": 228588904, "sha256": "300c5c051118df15bcb464904bf7c69d4f74b620853548d66b3d15ce210ef18b"},
-        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3365684", "name": "KreaFactory_v2.safetensors", "size": 228615552, "sha256": "94849d52bc0b9868b470c87664815df8c37ca4abbd821d28a90a76b8daae538c"},
-        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3390142", "name": "KreaDufour_E8.safetensors", "size": 228588968, "sha256": "53372fba4662f1c4b1fb8e84648c9068fd6b05ebf60438a493a7262ffff07ce0"},
-        {"type": "loras/krea2/adel_ai/illustration", "civitai": "3180823", "name": "KreaSam_E10.safetensors", "size": 228588904, "sha256": "d48ab4b79a462bf413e4ba856bdb32485e142795622ac7df2ace6d9524b8245b"}
+        {"type": "loras/krea2/conradlocke", "hf": "conradlocke/krea2-identity-edit", "file": "krea2_identity_edit_v1_2.safetensors", "size": 1828256432, "sha256": "6adf9a69cc9502d286db7b69964d37da7e9cfe4b05b4d004bc275f087d3fd3cf"}
       ],
       "custom_nodes": [
         {"git": "https://github.com/lbouaraba/comfyui-krea2edit.git"},
@@ -346,7 +362,7 @@
 
     "krea2-style-edit-controlnet": {
       "description": "krea2-style-edit + ControlNet depth : la carte de profondeur de l'image source (Depth Anything V2, comfyui_controlnet_aux) fixe les formes, avec la Control LoRA depth de Patil et les nodes comfyui-krea2-controlnet (facok) ; avec son workflow.",
-      "size": "22,5 Go",
+      "size": "24,3 Go",
       "extends": ["krea2-style-edit"],
       "models": [
         {"type": "loras/krea2/patil", "hf": "Patil/Krea-2-depth-controlnet", "file": "depth-control-lora.safetensors", "size": 861995928, "sha256": "fb80547ed79b47c1e3fea7bb9d36297e3917b2115fab6700ca1501350f9f483c"}

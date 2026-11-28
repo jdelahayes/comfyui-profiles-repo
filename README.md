@@ -49,7 +49,7 @@ variant only: for another one, change it in the workflow's **Workflow profiles**
 
 - **FLUX.2 [klein] 9B, FLUX.3 [klein]**: gated Hugging Face repositories, accept the license
   on Hugging Face and set `HF_TOKEN` (the FLUX.2 [klein] 4B is not gated).
-- **CivitAI** models (`krea2-heretic`, `krea2-loras-purplelady`, `krea2-style-edit`): set `CIVITAI_TOKEN`.
+- **CivitAI** models (`krea2-heretic`, `krea2-loras-purplelady`, `krea2-loras-adel_ai`, `krea2-style-edit`): set `CIVITAI_TOKEN`.
 
 ## Profiles
 
@@ -78,8 +78,9 @@ blocks for the others.
 | `krea2-styles` | Krea 2 Turbo + 10 official style LoRAs, including Ostris style_reference (with ComfyUI-Krea2-Ostris-Edit) | int8 (23.5 GB), fp8 (23.6 GB), bf16 (40.3 GB) |
 | `krea2-heretic` | Krea 2 Turbo + uncensored text encoders and LoRAs | int8 (33.7 GB), fp8 (23.8 GB), bf16 (40.6 GB) |
 | `krea2-loras-purplelady` | Krea 2 Turbo + [purplelady](https://civitai.com/user/purplelady)'s LoRAs | int8 (20.2 GB), fp8 (20.3 GB), bf16 (37.0 GB) |
-| `krea2-style-edit` | Style transfer by editing, consistent with the source (face, expression, pose, framing): Kreation v4b ([Adel_AI](https://civitai.com/user/Adel_AI)), Krea 2 Identity Edit LoRA and comfyui-krea2edit nodes, style instruction written by Generate Text from a reference image, Adel_AI illustration LoRAs, Krea2T-Enhancer, with its workflow (comfyui-profiles ≥ 0.15) | 21.6 GB |
-| `krea2-style-edit-controlnet` | `krea2-style-edit` + depth ControlNet: the depth map of the source locks the shapes ([comfyui-krea2-controlnet](https://github.com/facok/comfyui-krea2-controlnet), [Patil](https://huggingface.co/Patil/Krea-2-depth-controlnet) depth Control LoRA, Depth Anything V2), with its workflow | 22.5 GB |
+| `krea2-loras-adel_ai` | 12 [Adel_AI](https://civitai.com/user/Adel_AI) illustration LoRAs for Krea 2 (Cubism, Damos, Dufour, Factory, French, Klee, Koria, Richard, Sam, Sketching, Smoker, Smook), without a base model | 2.7 GB |
+| `krea2-style-edit` | Style transfer by editing, consistent with the source (face, expression, pose, framing): Kreation v4b ([Adel_AI](https://civitai.com/user/Adel_AI)), Krea 2 Identity Edit LoRA and comfyui-krea2edit nodes, style instruction written by Generate Text from a reference image, Adel_AI illustration LoRAs (`krea2-loras-adel_ai`), Krea2T-Enhancer, with its workflow (comfyui-profiles ≥ 0.15) | 23.4 GB |
+| `krea2-style-edit-controlnet` | `krea2-style-edit` + depth ControlNet: the depth map of the source locks the shapes ([comfyui-krea2-controlnet](https://github.com/facok/comfyui-krea2-controlnet), [Patil](https://huggingface.co/Patil/Krea-2-depth-controlnet) depth Control LoRA, Depth Anything V2), with its workflow | 24.3 GB |
 | `flux2-klein-9b` | FLUX.2 [klein] 9B distilled: text to image, multi-reference edit | fp8 (18.7 GB), kv-fp8 (19.1 GB), nvfp4 (13.1 GB), bf16 (35.1 GB), gguf (12.3 GB, for GPUs of 8 GB and more) |
 | `flux2-klein-base-9b` | FLUX.2 [klein] Base 9B, not distilled | fp8 (18.8 GB), nvfp4 (13.2 GB), bf16 (35.1 GB), gguf (12.3 GB) |
 | `flux2-klein-4b` | FLUX.2 [klein] 4B distilled (Apache 2.0): text to image, multi-reference edit | fp8 (12.7 GB), nvfp4 (6.9 GB), bf16 (16.4 GB) |
