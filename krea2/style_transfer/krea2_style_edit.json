@@ -1,8 +1,8 @@
 {
  "id": "c73ad5e7-8dd2-4492-ad52-28452be27fa8",
  "revision": 0,
- "last_node_id": 38,
- "last_link_id": 61,
+ "last_node_id": 39,
+ "last_link_id": 66,
  "nodes": [
   {
    "id": 16,
@@ -370,7 +370,8 @@
       6,
       11,
       17,
-      20
+      20,
+      63
      ]
     }
    ],
@@ -589,7 +590,7 @@
     294
    ],
    "flags": {},
-   "order": 20,
+   "order": 19,
    "mode": 0,
    "inputs": [
     {
@@ -979,7 +980,6 @@
      "name": "generated_text",
      "type": "STRING",
      "links": [
-      41,
       58
      ]
     },
@@ -1048,8 +1048,8 @@
    "id": 20,
    "type": "PreviewAny",
    "pos": [
-    824.6923222817668,
-    885
+    828.0030055610935,
+    890.4629470362808
    ],
    "size": [
     420,
@@ -1071,7 +1071,9 @@
      "localized_name": "STRING",
      "name": "STRING",
      "type": "STRING",
-     "links": null
+     "links": [
+      66
+     ]
     }
    ],
    "title": "Generated edit instruction",
@@ -1094,7 +1096,7 @@
     122.00001507154315
    ],
    "size": [
-    225,
+    301.894140625,
     217.99997514571223
    ],
    "flags": {},
@@ -1128,7 +1130,7 @@
      "widget": {
       "name": "prompt"
      },
-     "link": 60
+     "link": 66
     },
     {
      "localized_name": "grounding_px",
@@ -1404,7 +1406,7 @@
     }
    },
    "widgets_values": [
-    880696390360466,
+    835964000363774,
     "randomize",
     10,
     1,
@@ -1413,7 +1415,7 @@
     1
    ],
    "widgets_values_named": {
-    "seed": 880696390360466,
+    "seed": 835964000363774,
     "control_after_generate": "randomize",
     "steps": 10,
     "cfg": 1,
@@ -1456,7 +1458,7 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      27
+      62
      ]
     }
    ],
@@ -1467,62 +1469,6 @@
      "version": "8.0.2",
      "input_ue_unconnectable": {}
     }
-   }
-  },
-  {
-   "id": 12,
-   "type": "SaveImage",
-   "pos": [
-    1512.7272045537718,
-    -140.00001137244095
-   ],
-   "size": [
-    742.2220865885415,
-    1032.2222900390625
-   ],
-   "flags": {},
-   "order": 25,
-   "mode": 0,
-   "inputs": [
-    {
-     "localized_name": "images",
-     "name": "images",
-     "type": "IMAGE",
-     "link": 27
-    },
-    {
-     "localized_name": "filename_prefix",
-     "name": "filename_prefix",
-     "type": "STRING",
-     "widget": {
-      "name": "filename_prefix"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "localized_name": "images",
-     "name": "images",
-     "type": "IMAGE",
-     "links": null
-    }
-   ],
-   "properties": {
-    "Node name for S&R": "SaveImage",
-    "ue_properties": {
-     "widget_ue_connectable": {
-      "filename_prefix": true
-     },
-     "version": "8.0.2",
-     "input_ue_unconnectable": {}
-    }
-   },
-   "widgets_values": [
-    "krea2_style_edit"
-   ],
-   "widgets_values_named": {
-    "filename_prefix": "krea2_style_edit"
    }
   },
   {
@@ -1668,7 +1614,7 @@
     "Node name for S&R": "PixaromaLoraLoader",
     "cnr_id": "ComfyUI-Pixaroma",
     "ver": "147bdacb76af7d30ce60d6269dc93f5bbc0ebe4b",
-    "loraLoaderState": "{\"version\":1,\"loras\":[{\"id\":\"le37e06d8\",\"name\":\"krea2/conradlocke/krea2_identity_edit_v2.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[],\"custom\":[],\"at\":true},{\"id\":\"lmue6rpf30\",\"name\":\"krea2/adel_ai/illustration/KreaFactory_v2.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwyqz2ky0\",\"name\":\"krea2/adel_ai/illustration/KreaDufour_E8.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwzk2bx20\",\"name\":\"krea2/adel_ai/illustration/KreaSam_E10.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwzk58bg1\",\"name\":\"krea2/adel_ai/illustration/KreaDamos.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0ilgam0\",\"name\":\"krea2/adel_ai/illustration/KreaCubism.safetensors\",\"on\":false,\"sm\":0.4,\"sc\":0.4,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0k3ruq1\",\"name\":\"krea2/adel_ai/illustration/KreaSmoker.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0tuoeu2\",\"name\":\"krea2/adel_ai/illustration/KreaSketching_V2c.safetensors\",\"on\":true,\"sm\":2,\"sc\":2,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0uearj3\",\"name\":\"krea2/adel_ai/illustration/KreaRichard.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0wtvqz4\",\"name\":\"krea2/adel_ai/illustration/KreaIllustrator_v2.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true}],\"sep\":\", \",\"step\":0.05,\"defStrength\":1,\"linkStrength\":true,\"civitai\":true,\"thumbs\":true,\"hideExt\":true,\"accent\":null,\"cacheMode\":\"last\"}",
+    "loraLoaderState": "{\"version\":1,\"loras\":[{\"id\":\"le37e06d8\",\"name\":\"krea2/conradlocke/krea2_identity_edit_v2.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[],\"custom\":[],\"at\":true},{\"id\":\"lmue6rpf30\",\"name\":\"krea2/adel_ai/illustration/KreaFactory_v2.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwyqz2ky0\",\"name\":\"krea2/adel_ai/illustration/KreaDufour_E8.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwzk2bx20\",\"name\":\"krea2/adel_ai/illustration/KreaSam_E10.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwzk58bg1\",\"name\":\"krea2/adel_ai/illustration/KreaDamos.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0ilgam0\",\"name\":\"krea2/adel_ai/illustration/KreaCubism.safetensors\",\"on\":false,\"sm\":0.4,\"sc\":0.4,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0k3ruq1\",\"name\":\"krea2/adel_ai/illustration/KreaSmoker.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0tuoeu2\",\"name\":\"krea2/adel_ai/illustration/KreaSketching_V2c.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0uearj3\",\"name\":\"krea2/adel_ai/illustration/KreaRichard.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmx0wtvqz4\",\"name\":\"krea2/adel_ai/illustration/KreaIllustrator_v2.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true}],\"sep\":\", \",\"step\":0.05,\"defStrength\":1,\"linkStrength\":true,\"civitai\":true,\"thumbs\":true,\"hideExt\":true,\"accent\":null,\"cacheMode\":\"last\"}",
     "ue_properties": {
      "widget_ue_connectable": {},
      "version": "8.0.2",
@@ -1692,7 +1638,7 @@
       {
        "id": "lmue6rpf30",
        "name": "krea2/adel_ai/illustration/KreaFactory_v2.safetensors",
-       "on": false,
+       "on": true,
        "sm": 1,
        "sc": 1,
        "triggers": [
@@ -1764,9 +1710,9 @@
       {
        "id": "lmx0tuoeu2",
        "name": "krea2/adel_ai/illustration/KreaSketching_V2c.safetensors",
-       "on": true,
-       "sm": 2,
-       "sc": 2,
+       "on": false,
+       "sm": 1,
+       "sc": 1,
        "triggers": [
         "Bradhamel art style"
        ],
@@ -1826,7 +1772,7 @@
       {
        "id": "lmue6rpf30",
        "name": "krea2/adel_ai/illustration/KreaFactory_v2.safetensors",
-       "on": false,
+       "on": true,
        "sm": 1,
        "sc": 1,
        "triggers": [
@@ -1898,9 +1844,9 @@
       {
        "id": "lmx0tuoeu2",
        "name": "krea2/adel_ai/illustration/KreaSketching_V2c.safetensors",
-       "on": true,
-       "sm": 2,
-       "sc": 2,
+       "on": false,
+       "sm": 1,
+       "sc": 1,
        "triggers": [
         "Bradhamel art style"
        ],
@@ -1960,7 +1906,7 @@
    "flags": {
     "collapsed": false
    },
-   "order": 18,
+   "order": 20,
    "mode": 0,
    "inputs": [
     {
@@ -1979,7 +1925,7 @@
      "widget": {
       "name": "string_b"
      },
-     "link": 41
+     "link": 64
     },
     {
      "localized_name": "delimiter",
@@ -2407,7 +2353,8 @@
     },
     "cnr_id": "ausboss-nodes",
     "ver": "2.15.0",
-    "ausboss_transform_group_open": true
+    "ausboss_transform_group_open": true,
+    "ausboss_aspect_lock": false
    },
    "widgets_values": {
     "image": "qwen21_tiled_upscale_00005.png",
@@ -2759,7 +2706,8 @@
     },
     "cnr_id": "ausboss-nodes",
     "ver": "2.15.0",
-    "ausboss_transform_group_open": true
+    "ausboss_transform_group_open": true,
+    "ausboss_aspect_lock": false
    },
    "widgets_values": {
     "image": "KNBAX9FSX48Q9FP1H2JMMJBSV0.png",
@@ -2823,7 +2771,7 @@
     78
    ],
    "flags": {},
-   "order": 19,
+   "order": 18,
    "mode": 0,
    "inputs": [
     {
@@ -2856,7 +2804,7 @@
      "name": "STRING",
      "type": "STRING",
      "links": [
-      60
+      64
      ]
     },
     {
@@ -2867,6 +2815,7 @@
     }
    ],
    "properties": {
+    "Node name for S&R": "CR Text Input Switch",
     "ue_properties": {
      "version": "8.0.2",
      "widget_ue_connectable": {},
@@ -2883,14 +2832,13 @@
      "repeated_type_rule": 0,
      "group_restricted": 0,
      "color_restricted": 0
-    },
-    "Node name for S&R": "CR Text Input Switch"
+    }
    },
    "widgets_values": [
-    2
+    1
    ],
    "widgets_values_named": {
-    "Input": 2
+    "Input": 1
    }
   },
   {
@@ -2929,6 +2877,65 @@
     }
    ],
    "properties": {
+    "Node name for S&R": "PrimitiveStringMultiline",
+    "ue_properties": {
+     "version": "8.0.2",
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "title_regex": null,
+     "input_regex": null,
+     "group_regex": null,
+     "title_regex_invert": false,
+     "input_regex_invert": false,
+     "group_regex_invert": false,
+     "apply_to_unrepeated": 0,
+     "send_to_any": 0,
+     "string_to_combo": 0,
+     "repeated_type_rule": 0,
+     "group_restricted": 0,
+     "color_restricted": 0
+    }
+   },
+   "widgets_values": [
+    ""
+   ],
+   "widgets_values_named": {
+    "value": ""
+   }
+  },
+  {
+   "id": 39,
+   "type": "PixaromaCompare",
+   "pos": [
+    1512.727205940977,
+    -128.5452690801569
+   ],
+   "size": [
+    588.6243920024058,
+    857.1018973144339
+   ],
+   "flags": {},
+   "order": 25,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image1",
+     "name": "image1",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 63
+    },
+    {
+     "localized_name": "image2",
+     "name": "image2",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 62
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "PixaromaCompare",
     "ue_properties": {
      "version": "8.0.2",
      "widget_ue_connectable": {},
@@ -2946,14 +2953,32 @@
      "group_restricted": 0,
      "color_restricted": 0
     },
-    "Node name for S&R": "PrimitiveStringMultiline"
+    "compareState": {
+     "mode": 1,
+     "showWhich": 2,
+     "opacity": 0.5,
+     "images": [
+      {
+       "filename": "pixaroma_compare_pixcmp_rtklx_00005_.png",
+       "subfolder": "",
+       "type": "temp"
+      },
+      {
+       "filename": "pixaroma_compare_pixcmp_rtklx_00006_.png",
+       "subfolder": "",
+       "type": "temp"
+      }
+     ]
+    }
    },
    "widgets_values": [
-    "Bradhamel art style, Restyle this photo as a watercolor sketch. use only 8 colors to scketch."
+    ""
    ],
    "widgets_values_named": {
-    "value": "Bradhamel art style, Restyle this photo as a watercolor sketch. use only 8 colors to scketch."
-   }
+    "pixaroma_compare": ""
+   },
+   "color": "#1d1d1d",
+   "bgcolor": "#2a2a2a"
   }
  ],
  "links": [
@@ -3094,14 +3119,6 @@
    "VAE"
   ],
   [
-   27,
-   11,
-   0,
-   12,
-   0,
-   "IMAGE"
-  ],
-  [
    28,
    1,
    0,
@@ -3142,14 +3159,6 @@
    "STRING"
   ],
   [
-   41,
-   19,
-   0,
-   29,
-   1,
-   "STRING"
-  ],
-  [
    44,
    32,
    0,
@@ -3182,22 +3191,6 @@
    "LATENT"
   ],
   [
-   43,
-   31,
-   0,
-   19,
-   1,
-   "IMAGE"
-  ],
-  [
-   14,
-   18,
-   0,
-   19,
-   6,
-   "STRING"
-  ],
-  [
    58,
    19,
    0,
@@ -3214,12 +3207,20 @@
    "STRING"
   ],
   [
-   60,
-   37,
+   62,
+   11,
    0,
-   25,
-   3,
-   "STRING"
+   39,
+   1,
+   "IMAGE"
+  ],
+  [
+   63,
+   13,
+   0,
+   39,
+   0,
+   "IMAGE"
   ],
   [
    61,
@@ -3228,16 +3229,48 @@
    19,
    0,
    "CLIP"
+  ],
+  [
+   43,
+   31,
+   0,
+   19,
+   1,
+   "IMAGE"
+  ],
+  [
+   14,
+   18,
+   0,
+   19,
+   6,
+   "STRING"
+  ],
+  [
+   64,
+   37,
+   0,
+   29,
+   1,
+   "STRING"
+  ],
+  [
+   66,
+   20,
+   0,
+   25,
+   3,
+   "STRING"
   ]
  ],
  "groups": [],
  "config": {},
  "extra": {
   "ds": {
-   "scale": 0.660000000000005,
+   "scale": 0.5454545454545502,
    "offset": [
-    1438.8973203295832,
-    653.0960358279983
+    1513.2117474435595,
+    615.3246283088284
    ]
   },
   "ue_links": [],

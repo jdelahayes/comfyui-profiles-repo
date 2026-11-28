@@ -18,17 +18,19 @@ Written for this repository:
   in-context tokens, `ref_boost` 1, grounded instruction encoding, source pre-encoded at the size
   of the target latent), from an empty latent at denoise 1 (10 steps, cfg 1, er_sde, simple);
 - LoRAs in a Pixaroma LoRA loader: the identity edit LoRA and the illustration LoRAs of
-  [Adel_AI](https://civitai.com/user/Adel_AI) (KreaSketching on at 2; KreaFactory, KreaDufour,
-  KreaSam, KreaDamos, KreaCubism, KreaSmoker, KreaRichard, KreaIllustrator off, to switch on as
+  [Adel_AI](https://civitai.com/user/Adel_AI) (KreaFactory on; KreaDufour, KreaSam, KreaDamos,
+  KreaCubism, KreaSmoker, KreaSketching, KreaRichard, KreaIllustrator off, to switch on as
   needed; the profile installs the 13 LoRAs of `krea2-loras-adel_ai`, so the others can be added
   to the loader); their trigger words are put before the instruction;
 - the style comes through the instruction, chosen with a **Text Input Switch** node
-  ([Comfyroll](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes)): input 2 (the default) is
-  a hand-written instruction ("Bradhamel art style, Restyle this photo as a watercolor sketch.
-  use only 8 colors to scketch."); input 1 is a **Generate Text** node (Krea 2's Qwen3-VL text encoder,
-  thinking on) that looks at the style image and writes "Restyle this photo as ...". A
-  hand-written instruction (e.g. with "white background, solid black shadows") follows the
-  reference more closely.
+  ([Comfyroll](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes)): input 1 (the default) is
+  a **Generate Text** node (Krea 2's Qwen3-VL text encoder, thinking on) that looks at the style
+  image and writes "Restyle this photo as ..."; input 2 is a text box for a hand-written
+  instruction (empty), which follows the reference more closely (e.g. with "white background,
+  solid black shadows"); the instruction sent to the edit, after the trigger words, is shown in
+  the **Generated edit instruction** node;
+- the result is shown next to the source in an **Image Compare** node (Pixaroma), which keeps
+  it in ComfyUI's temp folder only: save it from the node, or add a Save Image node.
 
 Tested (Krea 2 Turbo int8, a photo portrait restyled after a flat vector illustration), and not
 kept:

@@ -345,7 +345,7 @@
     },
 
     "krea2-style-edit": {
-      "description": "Krea 2 (Kreamania v9, Adel_AI) : transfert de style par édition, cohérent avec l'image source (visage, expression, pose, cadrage) : LoRA Krea 2 Identity Edit v2 (conradlocke) et nodes comfyui-krea2edit, consigne de style écrite à la main ou par Generate Text à partir d'une image de référence, LoRAs d'illustration d'Adel_AI (KreaSketching active), Krea2T-Enhancer, recadrage des images avec les nodes AusBoss ; avec son workflow.",
+      "description": "Krea 2 (Kreamania v9, Adel_AI) : transfert de style par édition, cohérent avec l'image source (visage, expression, pose, cadrage) : LoRA Krea 2 Identity Edit v2 (conradlocke) et nodes comfyui-krea2edit, consigne de style écrite à la main ou par Generate Text à partir d'une image de référence, LoRAs d'illustration d'Adel_AI (KreaFactory active), Krea2T-Enhancer, recadrage des images avec les nodes AusBoss ; avec son workflow.",
       "size": "23,7 Go",
       "extends": ["krea2-common", "qwen3vl-4b[int8]", "krea2-loras-adel_ai"],
       "models": [
@@ -359,7 +359,7 @@
         {"git": "https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes.git"}
       ],
       "workflows": [
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit.json", "size": 63007}
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit.json", "size": 63522}
       ]
     },
 
