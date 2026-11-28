@@ -10,9 +10,9 @@ Written for this repository:
   an older version would install the primary file, `Kreation_V4b_int8_convrot_script_B`, under
   this name);
 - the source image is the reference of an edit, with the
-  [Krea 2 Identity Edit](https://huggingface.co/conradlocke/krea2-identity-edit) LoRA v1.2 and the
+  [Krea 2 Identity Edit](https://huggingface.co/conradlocke/krea2-identity-edit) LoRA v2 and the
   [comfyui-krea2edit](https://github.com/lbouaraba/comfyui-krea2edit) nodes (source latent as
-  in-context tokens, `ref_boost` 10, grounded instruction encoding), from an empty latent at
+  in-context tokens, `ref_boost` 2, grounded instruction encoding), from an empty latent at
   denoise 1 (10 steps, cfg 1, er_sde, beta57);
 - LoRAs in a Pixaroma LoRA loader: the identity edit LoRA and the illustration LoRAs of
   [Adel_AI](https://civitai.com/user/Adel_AI) (KreaKoria on; KreaFactory, KreaDufour, KreaSam
@@ -47,6 +47,14 @@ nodes, between the LoRAs and the edit patch. Lower the Control LoRA strength if 
 flattened too much; bypass the Control LoRA and Control Apply nodes to go back to the workflow
 without ControlNet.
 
-Its other settings differ from `krea2_style_edit.json`: `ref_boost` 6, scheduler `simple`, and a
+Its other settings differ from `krea2_style_edit.json`: scheduler `simple`, and a
 system prompt that no longer asks Generate Text to end the instruction with "Keep the same
 person, face, pose, expression, hair and composition." (the previous one is kept in a note).
+
+## Identity Edit v2
+
+Both workflows use the v2 of the identity edit LoRA (`krea2_identity_edit_v2`) with `ref_boost` 2
+(v1.2: 10 and 6). Compared with v1.2 at the same settings, v2 keeps the face and expression much
+closer to the source; it holds the identity on its own, so `ref_boost` can go down to 1-2, which
+lets more of the style through (at 5, the result stays close to a retouched photo). The v2
+LoRA was released with comfyui-krea2edit 2.0, which the profile installs from its git repository.

@@ -745,12 +745,12 @@
     "Node name for S&R": "Krea2EditModelPatch"
    },
    "widgets_values": [
-    10,
+    2,
     1,
     "fit"
    ],
    "widgets_values_named": {
-    "ref_boost": 10,
+    "ref_boost": 2,
     "ref_boost_a": 1,
     "fit_mode": "fit"
    }
@@ -1605,7 +1605,7 @@
     "Node name for S&R": "PixaromaLoraLoader",
     "cnr_id": "ComfyUI-Pixaroma",
     "ver": "147bdacb76af7d30ce60d6269dc93f5bbc0ebe4b",
-    "loraLoaderState": "{\"version\":1,\"loras\":[{\"id\":\"le37e06d8\",\"name\":\"krea2/conradlocke/krea2_identity_edit_v1_2.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[],\"custom\":[],\"at\":true},{\"id\":\"lmue6rpf30\",\"name\":\"krea2/adel_ai/illustration/KreaFactory_v2.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwyqz2ky0\",\"name\":\"krea2/adel_ai/illustration/KreaDufour_E8.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwzk2bx20\",\"name\":\"krea2/adel_ai/illustration/KreaSam_E10.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwzk58bg1\",\"name\":\"krea2/adel_ai/illustration/KreaKoria_E10.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true}],\"sep\":\", \",\"step\":0.05,\"defStrength\":1,\"linkStrength\":true,\"civitai\":true,\"thumbs\":true,\"hideExt\":true,\"accent\":null,\"cacheMode\":\"last\"}"
+    "loraLoaderState": "{\"version\":1,\"loras\":[{\"id\":\"le37e06d8\",\"name\":\"krea2/conradlocke/krea2_identity_edit_v2.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[],\"custom\":[],\"at\":true},{\"id\":\"lmue6rpf30\",\"name\":\"krea2/adel_ai/illustration/KreaFactory_v2.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwyqz2ky0\",\"name\":\"krea2/adel_ai/illustration/KreaDufour_E8.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwzk2bx20\",\"name\":\"krea2/adel_ai/illustration/KreaSam_E10.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true},{\"id\":\"lmwzk58bg1\",\"name\":\"krea2/adel_ai/illustration/KreaKoria_E10.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[\"Bradhamel art style\"],\"custom\":[],\"at\":true}],\"sep\":\", \",\"step\":0.05,\"defStrength\":1,\"linkStrength\":true,\"civitai\":true,\"thumbs\":true,\"hideExt\":true,\"accent\":null,\"cacheMode\":\"last\"}"
    },
    "widgets_values": [
     {
@@ -1613,7 +1613,7 @@
      "loras": [
       {
        "id": "le37e06d8",
-       "name": "krea2/conradlocke/krea2_identity_edit_v1_2.safetensors",
+       "name": "krea2/conradlocke/krea2_identity_edit_v2.safetensors",
        "on": true,
        "sm": 1,
        "sc": 1,
@@ -1687,7 +1687,7 @@
      "loras": [
       {
        "id": "le37e06d8",
-       "name": "krea2/conradlocke/krea2_identity_edit_v1_2.safetensors",
+       "name": "krea2/conradlocke/krea2_identity_edit_v2.safetensors",
        "on": true,
        "sm": 1,
        "sc": 1,
