@@ -356,7 +356,7 @@
         {"git": "https://github.com/capitan01R/ComfyUI-Krea2T-Enhancer.git"}
       ],
       "workflows": [
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit.json", "size": 37967}
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit.json", "size": 38694}
       ]
     },
 
@@ -372,7 +372,7 @@
         {"git": "https://github.com/Fannovel16/comfyui_controlnet_aux.git"}
       ],
       "workflows": [
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit_controlnet.json", "size": 32494}
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "krea2/style_transfer/krea2_style_edit_controlnet.json", "size": 32985}
       ]
     },
 

@@ -2,7 +2,7 @@
  "id": "c73ad5e7-8dd2-4492-ad52-28452be27fa8",
  "revision": 0,
  "last_node_id": 29,
- "last_link_id": 36,
+ "last_link_id": 37,
  "nodes": [
   {
    "id": 16,
@@ -619,7 +619,8 @@
      "name": "LATENT",
      "type": "LATENT",
      "links": [
-      24
+      24,
+      37
      ]
     }
    ],
@@ -700,6 +701,13 @@
      "link": null
     },
     {
+     "localized_name": "target_latent",
+     "name": "target_latent",
+     "shape": 7,
+     "type": "LATENT",
+     "link": 37
+    },
+    {
      "localized_name": "ref_boost",
      "name": "ref_boost",
      "shape": 7,
@@ -728,6 +736,26 @@
       "name": "fit_mode"
      },
      "link": null
+    },
+    {
+     "localized_name": "ref_position",
+     "name": "ref_position",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ref_position_a",
+     "name": "ref_position_a",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_position_a"
+     },
+     "link": null
     }
    ],
    "outputs": [
@@ -747,12 +775,16 @@
    "widgets_values": [
     2,
     1,
-    "fit"
+    "fit",
+    "aligned (trained)",
+    "aligned (trained)"
    ],
    "widgets_values_named": {
     "ref_boost": 2,
     "ref_boost_a": 1,
-    "fit_mode": "fit"
+    "fit_mode": "fit",
+    "ref_position": "aligned (trained)",
+    "ref_position_a": "aligned (trained)"
    }
   },
   {
@@ -2069,6 +2101,14 @@
    19,
    6,
    "STRING"
+  ],
+  [
+   37,
+   23,
+   0,
+   24,
+   7,
+   "LATENT"
   ]
  ],
  "groups": [],
