@@ -111,6 +111,20 @@
       ]
     },
 
+    "ashmotv-h3-style-transfer": {
+      "description": "H3 Style Transfer LoRA (Ashmotv) pour MiniMax H3 Ref2VA : une référence de style (image ou vidéo) en <Picture 1> et un prompt de contenu, la vidéo reprend le style sans le sujet de la référence. Node MiniMaxH3ReferenceToVideo, LoraLoaderModelOnly ; DS_step1080 (DiffSynth, rang 16) à 1.0 seule, v1.1_AIToolkit_step1600 (rang 4) à 1.25–1.6 seule, ou les deux ensemble à 1.0 et 0.75 ; fusions expérimentales balanced et latetame2 (rang 20) à 1.0. Réglages de l'auteur : 28 steps (8 steps affaiblissent le style), res_multistep/beta, 672×384, 73 images, ref_image_size match ; déconnecter les entrées ref_video/ref_audio inutilisées. Prompt : « Styl3_transf3r, Use <Picture 1> as the exact style reference. » puis « integrated_multimodal_description: [Shot 1] ... » ; quelques mots décrivant le style aident. Sans workflow. Licence MiniMax H3 Community.",
+      "size": {"int8": "52,8 Go", "bf16": "124,9 Go"},
+      "extends": ["minimax-h3-ref2va"],
+      "variants": ["int8", "bf16"],
+      "default_variant": "int8",
+      "models": [
+        {"type": "loras/h3/ashmotv", "hf": "Ashmotv/H3-Style-Transfer-LoRA", "file": "Style_transfer_DS_step1080.safetensors", "size": 155106568, "sha256": "2756c68141ebf396cd21613825df0aa8497e8ee292047caa5f71337f9871f66e"},
+        {"type": "loras/h3/ashmotv", "hf": "Ashmotv/H3-Style-Transfer-LoRA", "file": "Style_transfer_v1.1_AIToolkit_step1600.safetensors", "size": 38815792, "sha256": "320c70d75923e902095cc96056464ebfe6619ee5e82234a1207e196854b40cf2"},
+        {"type": "loras/h3/ashmotv", "hf": "Ashmotv/H3-Style-Transfer-LoRA", "file": "experimental/Style_transfer_merge_balanced.safetensors", "size": 193871288, "sha256": "9325fbce6307b51fc0b3fe1d961d14ab892bc119b95a8a9465000edcab71dd91"},
+        {"type": "loras/h3/ashmotv", "hf": "Ashmotv/H3-Style-Transfer-LoRA", "file": "experimental/Style_transfer_merge_latetame2.safetensors", "size": 193871296, "sha256": "7e9f84ff06b374f4c697dfee168b7a7ad361ba4aab3bcb1e4d1c4c251b320d40"}
+      ]
+    },
+
     "minimax-h3-image": {
       "description": "MiniMax H3 Image : texte vers image et édition d'image (templates officiels ComfyUI), avec le text encoder MiniMax H3 et le prompt enhancer Qwen3.5-9B w4a8. int8 et w4a8 : text encoder int8 ; bf16 : text encoder bf16.",
       "size": {"int8": "56,6 Go", "w4a8": "48,2 Go", "bf16": "100,3 Go"},
