@@ -34,6 +34,9 @@ Changes:
   `chatrlabs-qwen_image_2.1-uncensored[int8]`, with this repository's `profiles.json` as source, and a note.
 
 The Turbo LoRA also works on the other builds (FP8, NVFP4, GGUF, BF16): pick their file in the loader.
+The 4-step Turbo LoRA (`chatrlabs-omni-turbo-4step-fp32.safetensors`, also installed) is used the
+same way: pick it in the LoRA loader of the Turbo workflows and set the sampler to 4 steps, CFG 1
+(benchmarked by ChatR Labs on the BF16 build only).
 
 ## GGUF workflows
 
@@ -44,9 +47,9 @@ INT8 text encoder, BF16 VAE, verified by ChatR Labs with ComfyUI 0.39.0), for th
 
 Changes:
 - `UNETLoader` replaced by `Unet Loader (GGUF)` ([ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF),
-  installed by the `gguf-q4` and `gguf-q5` variants), on the Q4_K_M build
-  (`qwen-image-2.1-step90000-Q4_K_M.gguf`, for 6 GB GPUs); pick the Q5_K_M one in the loader for
-  `gguf-q5`;
+  installed by the `gguf-*` variants), on the Q4_K_M build
+  (`qwen-image-2.1-step90000-Q4_K_M.gguf`, for 6 GB GPUs); pick the file of the installed variant
+  in the loader for `gguf-q4_0` (Q4_0), `gguf-q5` (Q5_K_M), `gguf-q6` (Q6_K) or `gguf-q8` (Q8_0);
 - the models are referenced in their family subfolder, where the profiles install them:
   `diffusion_models/qwen_image_2.1/chatrlabs/`, `text_encoders/qwen_image_2.1/`,
   `vae/qwen_image_2.1/` (`qwen_image_2.1-common[int8]`);
