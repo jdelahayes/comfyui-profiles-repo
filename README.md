@@ -25,9 +25,9 @@ Models are installed in a subfolder named after their family (`diffusion_models/
 (`flux2-vae.safetensors`, Qwen text encoders) don't collide. A file that is identical (same
 sha256) in several families is installed once, in a shared folder:
 - `text_encoders/qwen3vl/` (`qwen3vl-4b`): the Qwen3-VL-4B text encoder of Krea 2, FLUX.3 [klein]
-  (int8) and Fibo 2.0;
-- `vae/flux2/` (`flux2-vae`): the FLUX.2 VAE of FLUX.2 [klein], FLUX.3 [klein], MOSS-Image and
-  Fibo 2.0;
+  (int8), Fibo 2.0 and RMBG 3.0;
+- `vae/flux2/` (`flux2-vae`): the FLUX.2 VAE of FLUX.2 [klein], FLUX.3 [klein], MOSS-Image,
+  Fibo 2.0 and RMBG 3.0;
 - `vae/qwen-image/` (`qwen-image-vae`): the Qwen Image VAE of Krea 2 and Qwen Image Edit 2511;
 - `text_encoders/qwen3.5/` (`qwen3.5-9b`): the Qwen3.5-9B text encoder of MOSS-Image and the
   prompt enhancer of MiniMax H3 Image;
@@ -100,6 +100,7 @@ blocks for the others.
 | `fibo2-dev` | Fibo 2.0 (BRIA AI) Dev: text to image, with the turbo LoRA; non-commercial license (CC BY-NC 4.0) | int8 (15.6 GB), bf16 (27.7 GB) |
 | `fibo2-edit-turbo` | Fibo 2.0 Edit Turbo: image edit in 4 steps; non-commercial license (CC BY-NC 4.0) | int8 (13.6 GB), bf16 (25.7 GB) |
 | `ausboss-fibo2` | FIBO 2.0 Generate + Edit workflow by AusBoss: Qwen3-VL 8B (auto prompt), SeedVR2, AusBoss nodes, without the base model (with `fibo2-edit-turbo[int8]`) | 13.3 GB |
+| `rmbg3` | [RMBG 3.0](https://huggingface.co/briaai/RMBG-3.0-Comfy) (BRIA AI): background removal with a soft alpha matte (hair, glass, veils), 4 steps, with the official template (auto matting prompt by Qwen3-VL-4B); non-commercial license (CC BY-NC 4.0) | int8 (13.6 GB), bf16 (25.7 GB) |
 | `qwen_image_2.1-turbo` | Qwen Image 2.1 Turbo | int8 (26.8 GB), bf16 (41.9 GB) |
 | `qwen_image_2.1` | Qwen Image 2.1 | int8 (26.8 GB), bf16 (41.9 GB) |
 | `chatrlabs-qwen_image_2.1-uncensored` | [Qwen Image 2.1 Uncensored Omni](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) by ChatR Labs (Omni LoRA merged, 35 steps, CFG 5), with the Qwen Image 2.1 int8 text encoder, the Turbo LoRAs (8 or 4 steps, CFG 1), ChatR Labs' workflows (text to image and editing, 35 steps or Turbo) and the Omni LoRA v0.1 (for the base `qwen_image_2.1`); non-commercial license (Qwen Research) | int8 (28.8 GB), fp8 (28.6 GB), nvfp4 (25.7 GB), gguf-q4_0 (25.7 GB, lightest), gguf-q4 (26.0 GB, for 6 GB GPUs), gguf-q5 (26.7 GB), gguf-q6 (27.5 GB), gguf-q8 (29.2 GB, near lossless), bf16 (35.7 GB) |
@@ -127,6 +128,7 @@ which is what the workflows declare.
 | [`z-image/`](z-image/) | `z-image-turbo`, `z-image-turbo-controlnet` | Official ComfyUI templates (MIT) |
 | [`fibo2/`](fibo2/) | `fibo2-dev`, `fibo2-edit-turbo` | Written for this repository (no official template yet) |
 | [`fibo2/ausboss/`](fibo2/ausboss/) | `ausboss-fibo2` (with `fibo2-edit-turbo[int8]`) | FIBO 2.0 edit or text to image by AusBoss (4 steps, auto prompt, SeedVR2 2x) |
+| [`rmbg3/`](rmbg3/) | `rmbg3` | Official ComfyUI template (MIT) |
 | [`h3/dmad/`](h3/dmad/) | `dmad-minimax-h3` | DMAD workflows by Zhengming Yu (text to video with audio, 4/8 steps, 8 GB GPUs) |
 | [`h3/obvpm/`](h3/obvpm/) | `minimax-h3-obvpm-r2v` | OBVPM Timeline R2V |
 | [`h3/image/`](h3/image/) | `minimax-h3-image` | Official ComfyUI templates (MIT) |
