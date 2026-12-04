@@ -160,6 +160,25 @@
       ]
     },
 
+    "ashmotv-h3-style-transfer-image": {
+      "description": "H3 Style Transfer LoRA (Ashmotv) sur MiniMax H3 Image : édition d'une image source (<Picture 1>) dans le style d'une image de référence (<Picture 2>), d'après le template officiel d'édition. LoRA DS_step1080 à 1.0 par le node H3 Video LoRA for H3 Image (DeepNeuralNerd), qui retire les entrées audio et de sortie vidéo de la LoRA vidéo ; v1.1_AIToolkit_step1600 (1.3) dans un loader Pixaroma contourné, à essayer à la place. Sampler LCM (SamplerLCM, s_noise 1.1 / s_noise_end 0.9) en 6 steps, CFG 1 ; images recadrées et mises à 16 MP avec les nodes AusBoss ; prompt « Styl3_transf3r, Use <Picture 2> as the exact style reference. » écrit à la main ou par le prompt enhancer Qwen3.5-9B. Licence MiniMax H3 Community.",
+      "size": {"int8": "56,8 Go", "w4a8": "48,4 Go", "bf16": "100,5 Go"},
+      "extends": ["minimax-h3-image"],
+      "variants": ["int8", "w4a8", "bf16"],
+      "default_variant": "int8",
+      "models": [
+        {"type": "loras/h3/ashmotv", "hf": "Ashmotv/H3-Style-Transfer-LoRA", "file": "Style_transfer_DS_step1080.safetensors", "size": 155106568, "sha256": "2756c68141ebf396cd21613825df0aa8497e8ee292047caa5f71337f9871f66e"},
+        {"type": "loras/h3/ashmotv", "hf": "Ashmotv/H3-Style-Transfer-LoRA", "file": "Style_transfer_v1.1_AIToolkit_step1600.safetensors", "size": 38815792, "sha256": "320c70d75923e902095cc96056464ebfe6619ee5e82234a1207e196854b40cf2"}
+      ],
+      "custom_nodes": [
+        {"git": "https://github.com/ausboss/ComfyUI-AusBoss.git"},
+        {"git": "https://github.com/DeepNeuralNerd/H3-Video-LoRA-Loader-for-Image.git"}
+      ],
+      "workflows": [
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/image/ashmotv/image_minimax_h3_style_transfer_lcm.json", "name": "ashmotv/image_minimax_h3_style_transfer_lcm.json", "size": 166106}
+      ]
+    },
+
     "minimax-h3-hybrid-int8": {
       "description": "MiniMax H3 Hybrid (smhfacct, int8)",
       "size": "52,2 Go",

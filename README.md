@@ -67,6 +67,7 @@ blocks for the others.
 | `ashmotv-h3-style-transfer` | `minimax-h3-ref2va` + [H3 Style Transfer LoRA](https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA) by Ashmotv: a video of the prompt's content in the style of a reference image or video (DS-1080, v1.1-1600 and the two experimental merges), without a workflow; MiniMax H3 Community License | int8 (52.8 GB), bf16 (124.9 GB) |
 | `minimax-h3-image` | MiniMax H3 Image: text to image and image edit, with the official templates (prompt enhancer Qwen3.5-9B w4a8) | int8 (56.6 GB), w4a8 (48.2 GB), bf16 (100.3 GB) |
 | `ausboss-minimax-h3-image` | MiniMax H3 Image Generate + Edit workflow by AusBoss (4/16 MP, 8 pictures, auto prompt, 2-step pDMD LoRA, SeedVR2 2x) with the int8 text encoder, without the base model (with `minimax-h3-image[int8]`) | 5.9 GB |
+| `ashmotv-h3-style-transfer-image` | `minimax-h3-image` + [H3 Style Transfer LoRA](https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA) by Ashmotv: a picture edited in the style of a reference picture, LCM sampler, with its workflow, H3-Video-LoRA-Loader-for-Image and AusBoss nodes; MiniMax H3 Community License | int8 (56.8 GB), w4a8 (48.4 GB), bf16 (100.5 GB) |
 | `minimax-h3-hybrid-int8` | MiniMax H3 Hybrid (smhfacct) | 52.2 GB |
 | `minimax-h3-obvpm-r2v` | MiniMax H3 OBVPM Timeline R2V, with its workflows | 92.5 GB |
 | `flux2-vae` | FLUX.2 VAE shared by FLUX.2 [klein], FLUX.3 [klein], MOSS-Image and Fibo 2.0, in `vae/flux2/` | 336 MB |
@@ -133,6 +134,7 @@ which is what the workflows declare.
 | [`h3/obvpm/`](h3/obvpm/) | `minimax-h3-obvpm-r2v` | OBVPM Timeline R2V |
 | [`h3/image/`](h3/image/) | `minimax-h3-image` | Official ComfyUI templates (MIT) |
 | [`h3/image/ausboss/`](h3/image/ausboss/) | `ausboss-minimax-h3-image` (with `minimax-h3-image[int8]`) | MiniMax H3 Image generate + edit by AusBoss (4/16 MP, up to 8 pictures, auto prompt, 2-step LoRA, SeedVR2 2x) |
+| [`h3/image/ashmotv/`](h3/image/ashmotv/) | `ashmotv-h3-style-transfer-image` | Style transfer with Ashmotv's LoRA on MiniMax H3 Image (official edit template, LCM sampler, AusBoss crop nodes) |
 | [`h3/pika/`](h3/pika/) | `minimax-h3-pika-flex` | Official ComfyUI templates (MIT) |
 | [`qwen_image_2.1/ausboss/`](qwen_image_2.1/ausboss/) | `ausboss-qwen_image_2.1` (and `sam3.1` for Inpaint, Cut Out + Remove) | Qwen Image 2.1 workflows by AusBoss (generate + edit, outpaint, inpaint, swaps, upscale) |
 | [`qwen_image_2.1/chatrlabs/`](qwen_image_2.1/chatrlabs/) | `chatrlabs-qwen_image_2.1-uncensored[int8]`, `[gguf-q4_0]`, `[gguf-q4]`, `[gguf-q5]`, `[gguf-q6]`, `[gguf-q8]`; `qwen_image_2.1[int8]` with `chatrlabs-qwen_image_2.1-uncensored[]` (LoRA) | ChatR Labs workflows (text to image and editing, 35 steps or Turbo LoRA 8 steps), GGUF version of their former example workflow, an image edit workflow made from it, and text to image with the Omni LoRA v0.1 on the base model (Qwen Research license) |
