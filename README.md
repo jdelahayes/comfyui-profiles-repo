@@ -69,7 +69,7 @@ blocks for the others.
 | `ausboss-minimax-h3-image` | MiniMax H3 Image Generate + Edit workflow by AusBoss (4/16 MP, 8 pictures, auto prompt, 2-step pDMD LoRA, SeedVR2 2x) with the int8 text encoder, without the base model (with `minimax-h3-image[int8]`) | 5.9 GB |
 | `ashmotv-h3-style-transfer-image` | `minimax-h3-image` + [H3 Style Transfer LoRA](https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA) by Ashmotv: a picture edited in the style of a reference picture, LCM sampler, with its workflow, H3-Video-LoRA-Loader-for-Image and AusBoss nodes; MiniMax H3 Community License | int8 (56.8 GB), w4a8 (48.4 GB), bf16 (100.5 GB) |
 | `minimax-h3-hybrid-int8` | MiniMax H3 Hybrid (smhfacct) | 52.2 GB |
-| `minimax-h3-obvpm-r2v` | MiniMax H3 OBVPM Timeline R2V, with its workflows | 92.5 GB |
+| `minimax-h3-obvpm-r2v` | MiniMax H3 OBVPM Timeline R2V, with its workflows (+ `sam3.1`; DMAD, Pika Flex, anti-burn LoRAs, 2D latent upscaler, RIFE) | 79.8 GB |
 | `flux2-vae` | FLUX.2 VAE shared by FLUX.2 [klein], FLUX.3 [klein], MOSS-Image and Fibo 2.0, in `vae/flux2/` | 336 MB |
 | `qwen-image-vae` | Qwen Image VAE shared by Krea 2 and Qwen Image Edit 2511, in `vae/qwen-image/` | 254 MB |
 | `qwen3.5-2b` | Qwen3.5-2B bf16 in `text_encoders/qwen3.5/`: lighter prompt writer (Generate Text) than the 9B, fits in 6 GB of VRAM; pick it in the prompt enhancer loader | 4.5 GB |
