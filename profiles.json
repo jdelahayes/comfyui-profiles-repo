@@ -189,14 +189,15 @@
     },
 
     "minimax-h3-obvpm-r2v": {
-      "description": "MiniMax H3 OBVPM Timeline R2V (workflows h3/obvpm : Ref2VA et FL2VA int8, text encoder nvfp4, LoRAs turbo lightx2v/DMAD/Pika/drbaph, anti-burn, upscalers latents 2D/3D, SAM 3.1, RIFE)",
-      "size": "79,8 Go",
+      "description": "MiniMax H3 OBVPM Timeline R2V (workflows h3/obvpm : Ref2VA et FL2VA int8, text encoder nvfp4, LoRAs turbo lightx2v/DMAD/Pika/drbaph, anti-burn, upscalers latents 2D/3D et Steppe, SAM 3.1, RIFE)",
+      "size": "80,3 Go",
       "extends": ["minimax-h3-common[]", "sam3.1"],
       "custom_nodes": [
         {"gdrive": "https://drive.google.com/file/d/1oQ-RoHad2miNaDtNl-LhznrRslrO21LF/view?usp=sharing", "name": "comfyui-obvpm-timeline"},
         {"gdrive": "https://drive.google.com/file/d/1wmBt4Xxtg6zVO4_ueKVVUsk5_9N-zD55/view?usp=sharing", "name": "comfyui-obvpm-pro-extensions"},
         {"gdrive": "https://drive.google.com/file/d/1Ntq1-Mi0sK_4VJE7w7Q1O_9A6D39TNXv/view?usp=sharing", "name": "comfyui-obvpm"},
-        {"git": "https://github.com/FranckyB/ComfyUI-H3RefModPicker"}
+        {"git": "https://github.com/FranckyB/ComfyUI-H3RefModPicker"},
+        {"git": "https://github.com/TensorForger/ComfyUI-Steppe"}
       ],
       "models": [
         {"type": "diffusion_models/h3", "hf": "Comfy-Org/MiniMax-H3", "file": "diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors", "size": 20970379616, "sha256": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779"},
@@ -208,6 +209,7 @@
         {"type": "loras/h3/lightx2v/Minimax-h3-Turbo", "hf": "lightx2v/Minimax-h3-Turbo", "file": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors", "size": 1956193000, "sha256": "6a56f41ab4229c9dd845b9501bbd475ee57e112d846cf2e819d534a1ae928c5a"},
         {"type": "loras/h3/drbaph", "hf": "drbaph/MiniMax-H3-Turbo-Lora-ComfyUI", "file": "minimax_h3_turbo_v4_step600_ema_pruned_comfyui.safetensors", "size": 620285592, "sha256": "7098acf3ee75028fd9fcd948f50fcc8d995057fabb76f86bd3ca2c0ffc58e409"},
         {"type": "latent_upscale_models/h3/lbh-123-ai", "hf": "LBH-123-AI/Minimax_h3_latent_Upscaler", "file": "minimax_h3_latent_upscaler_2d_conv_v1/minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors", "size": 364308928, "sha256": "6e0f35692784ba2376704a48a90fb07f90aef76ef21200d5525d6627a54fe909"},
+        {"type": "latent_upscale_models/h3/tensorforger", "hf": "TensorForger/Steppe-H3-Video", "file": "steppe_h3_video_259M_4step.safetensors", "size": 519826696, "sha256": "1cf8f2460b16106a50d7d87d0640bc1f5e0c6a74612ce6e9a2f11dada689d31c"},
         {"type": "loras/h3/imagineer13", "hf": "Imagineer13/H3-Anti-Burn-LoRA", "file": "h3_antiburn_universal_v1.safetensors", "size": 310168728, "sha256": "8f76dc3c63afa8c556c620b4b7f2ffeeb666f0aa9382a9ce3a07fd6120d0f154"},
         {"type": "loras/h3/zhengmingyu", "hf": "ZhengmingYu/DMAD", "file": "minimax_h3/dmad_minimax_h3_4step_full_critic_comfyui.safetensors", "size": 1956195976, "sha256": "d3ee9f599ef1ac2d76850e90372ce9064fdc2c16e7f3de6a7ba9bc90cb91eb1b"},
         {"type": "loras/h3/zhengmingyu", "hf": "ZhengmingYu/DMAD", "file": "minimax_h3/dmad_minimax_h3_8step_full_critic_comfyui.safetensors", "size": 1956196016, "sha256": "acb2c015ca171eb175165fca962ba29e2ace8a78f6ce015017561c4b78474933"},
@@ -215,12 +217,12 @@
         {"type": "frame_interpolation/comfy-org", "hf": "Comfy-Org/Frame-Interpolation", "file": "frame_interpolation/rife_v4.26.safetensors", "size": 22674688, "sha256": "151874592c877740e5db11522f4514df569eeafb0a0fcb2696f16e9e8d317c94"}
       ],
       "workflows": [
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.0-016-pro.json", "size": 514486},
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.0-016-pro-refmod.json", "size": 525549},
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.0-016-pro-refmod-picker.json", "size": 520044},
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.0-016-pro-refmod-fantastic.json", "size": 517261},
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.0-016-pro-fantastic-loaders.json", "size": 483285},
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.0-016-pro-fantastic-full.json", "size": 489139}
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.1-017-pro.json", "size": 527593},
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.1-017-pro-refmod.json", "size": 538656},
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.1-017-pro-refmod-picker.json", "size": 533151},
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.1-017-pro-refmod-fantastic.json", "size": 531647},
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.1-017-pro-fantastic-loaders.json", "size": 497301},
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "h3/obvpm/h3_obvpm_v0.6.1-017-pro-fantastic-full.json", "size": 503154}
       ]
     },
 
