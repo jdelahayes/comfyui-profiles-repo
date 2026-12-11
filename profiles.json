@@ -772,6 +772,47 @@
       ]
     },
 
+    "ideogram4": {
+      "description": "Ideogram 4 (Comfy-Org/Ideogram-4) : texte vers image, fort sur la typographie et la mise en page ; prompts en légende JSON structurée (description, style, objets avec boîtes et couleurs hex), CFG asymétrique avec un second modèle « unconditional » (DualModelGuider), presets Quality 48 / Default 20 / Turbo steps. Templates officiels ComfyUI (int8 et fp8), avec le modèle de légende à copier dans un LLM. Text encoder Qwen3-VL-8B (fp8 pour int8 et fp8, nvfp4 pour nvfp4) dans text_encoders/qwen3vl/, VAE FLUX.2 partagé (flux2-vae). nvfp4 : GPU Blackwell uniquement. Licence Ideogram non commerciale.",
+      "size": {"int8": "30,1 Go", "fp8": "29,5 Go", "nvfp4": "17,6 Go"},
+      "extends": ["comfyui-common", "flux2-vae"],
+      "variants": ["int8", "fp8", "nvfp4"],
+      "default_variant": "int8",
+      "models": [
+        {"variant": "int8", "type": "diffusion_models/ideogram4", "hf": "Comfy-Org/Ideogram-4", "file": "diffusion_models/ideogram4_int8_convrot.safetensors", "size": 9583465712, "sha256": "a9164002943463b4c7b2abd88c82a488c088acc35762651e4d8604d6ce4a163d"},
+        {"variant": "int8", "type": "diffusion_models/ideogram4", "hf": "Comfy-Org/Ideogram-4", "file": "diffusion_models/ideogram4_unconditional_int8_convrot.safetensors", "size": 9583465712, "sha256": "cd03ed94f244c9cb705e7d30ca0f40b5f5b004bb20674117adff88d16416c23d"},
+        {"variant": "fp8", "type": "diffusion_models/ideogram4", "hf": "Comfy-Org/Ideogram-4", "file": "diffusion_models/ideogram4_fp8_scaled.safetensors", "size": 9280741285, "sha256": "49a946f1b0f8bcf5eab7d3b1ecc7b453c104e034cb1b592032745692724bd306"},
+        {"variant": "fp8", "type": "diffusion_models/ideogram4", "hf": "Comfy-Org/Ideogram-4", "file": "diffusion_models/ideogram4_unconditional_fp8_scaled.safetensors", "size": 9280741293, "sha256": "9b359007dae162cca7591d00868feea733eb7c56e56e3a214a4d5a9a2a07cd60"},
+        {"variant": "nvfp4", "type": "diffusion_models/ideogram4", "hf": "Comfy-Org/Ideogram-4", "file": "diffusion_models/ideogram4_nvfp4_mixed.safetensors", "size": 5490550037, "sha256": "e7923b4b0a1129ae5afcc09e63046185688c8b09eb9a1a748cccdbde5d381609"},
+        {"variant": "nvfp4", "type": "diffusion_models/ideogram4", "hf": "Comfy-Org/Ideogram-4", "file": "diffusion_models/ideogram4_unconditional_nvfp4_mixed.safetensors", "size": 5490550037, "sha256": "639e37bd1dd7ee35e23c7cfccf93a518ddc7f4587818956ec42b31e659fd6ac0"},
+        {"variant": ["int8", "fp8"], "type": "text_encoders/qwen3vl", "hf": "Comfy-Org/Ideogram-4", "file": "text_encoders/qwen3vl_8b_fp8_scaled.safetensors", "size": 10588637512, "sha256": "4ba424cf62e51392e4d1a39933e803706f4e823c1065f36aaf149c6453f66bcd"},
+        {"variant": "nvfp4", "type": "text_encoders/qwen3vl", "hf": "Comfy-Org/Ideogram-4", "file": "text_encoders/qwen3vl_8b_nvfp4.safetensors", "size": 6305221764, "sha256": "e462e9e0c3b9313ae17f82040d7c77beb92d7aef3e40692d7803228dab7c3b98"}
+      ],
+      "workflows": [
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "ideogram/image_ideogram4_t2i_int8.json", "size": 126747},
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "ideogram/image_ideogram4_t2i.json", "size": 121221}
+      ]
+    },
+
+    "ideogram4.6": {
+      "description": "Ideogram 4.6 dev (ideogram-ai/Ideogram-4.6-dev-Comfy, en preview : dépôt Hugging Face restreint, demander l'accès et définir HF_TOKEN) : texte vers image et édition d'image en 12 steps (Ideogram 4 Scheduler, profil 4.6). Templates officiels ComfyUI : Magic Prompt (Qwen3-VL-8B + LoRA magic prompt) qui réécrit le prompt en légende, désactivable pour envoyer le texte tel quel ; édition avec Reference Multi Latent et Snapback (restaure les pixels non modifiés). Text encoder Qwen3-VL-8B : mêmes fichiers (sha256) que Qwen Image 2.1, dans text_encoders/qwen_image_2.1/ ; VAE FLUX.2 partagé (flux2-vae). int8 : GPU 24 Go ; bf16 : 80 Go. Licence Ideogram 4.6 non commerciale.",
+      "size": {"int8": "20,1 Go", "bf16": "37,3 Go"},
+      "extends": ["comfyui-common", "flux2-vae"],
+      "variants": ["int8", "bf16"],
+      "default_variant": "int8",
+      "models": [
+        {"variant": "int8", "type": "diffusion_models/ideogram4.6", "hf": "ideogram-ai/Ideogram-4.6-dev-Comfy", "file": "diffusion_models/ideogram_4.6_int8_convrot.safetensors", "size": 9588217306, "sha256": "065b12b2ccd96cf7a79a89d8bb8bd932e7fd756b24ed249c980d1a712042d5af"},
+        {"variant": "bf16", "type": "diffusion_models/ideogram4.6", "hf": "ideogram-ai/Ideogram-4.6-dev-Comfy", "file": "diffusion_models/ideogram_4.6_bf16.safetensors", "size": 18563372656, "sha256": "33efa1039530cd9e1545fd8d169e11c2d68dcac6988f447b2f4be53cf7b30d29"},
+        {"type": "loras/ideogram4.6", "hf": "ideogram-ai/Ideogram-4.6-dev-Comfy", "file": "loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors", "size": 840052936, "sha256": "6619532aa6cd3ee869a5efeb7f808b35fbdf48c0e96e52bcba24fdcedf2670c0"},
+        {"variant": "int8", "type": "text_encoders/qwen_image_2.1", "hf": "Comfy-Org/Qwen-Image-2.1", "file": "text_encoders/qwen3vl_8b_int8_convrot.safetensors", "size": 9350798360, "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f"},
+        {"variant": "bf16", "type": "text_encoders/qwen_image_2.1", "hf": "Comfy-Org/Qwen-Image-2.1", "file": "text_encoders/qwen3vl_8b_bf16.safetensors", "size": 17534334616, "sha256": "68bdc82bc1b66851162ae656225e7e2068166b603db19bd5d5a3b90eb12669a9"}
+      ],
+      "workflows": [
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "ideogram/image_ideogram_4_6_text_to_image.json", "size": 32198},
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "ideogram/image_ideogram_4_6_image_edit.json", "size": 38036}
+      ]
+    },
+
     "qwen_image_2.1-common": {
       "description": "Qwen Image 2.1 Common",
       "size": {"int8": "19,5 Go", "bf16": "27,7 Go"},
