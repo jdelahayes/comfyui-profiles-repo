@@ -62,7 +62,7 @@ blocks for the others.
 
 | Profile | Contents | Variants (size) |
 |---|---|---|
-| `comfyui-common` | Common custom nodes (KJNodes, rgthree, RES4LYF, VideoHelperSuite...), inherited by every profile | – |
+| `comfyui-common` | Common custom nodes (KJNodes, rgthree, RES4LYF, VideoHelperSuite, AusBoss...), inherited by every profile | – |
 | `minimax-h3-fl2va` | MiniMax H3 FL2VA | int8 (52.2 GB), bf16 (124.3 GB) |
 | `minimax-h3-ref2va` | MiniMax H3 Ref2VA | int8 (52.2 GB), bf16 (124.3 GB) |
 | `minimax-h3-all` | `minimax-h3-fl2va` + `minimax-h3-ref2va` | int8 (73.2 GB), bf16 (190.6 GB) |
