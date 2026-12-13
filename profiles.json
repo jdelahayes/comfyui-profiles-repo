@@ -795,8 +795,8 @@
     },
 
     "ideogram4.6": {
-      "description": "Ideogram 4.6 dev (ideogram-ai/Ideogram-4.6-dev-Comfy, en preview : dépôt Hugging Face restreint, demander l'accès et définir HF_TOKEN) : texte vers image et édition d'image en 12 steps (Ideogram 4 Scheduler, profil 4.6). Templates officiels ComfyUI : Magic Prompt (Qwen3-VL-8B + LoRA magic prompt) qui réécrit le prompt en légende, désactivable pour envoyer le texte tel quel ; édition avec Reference Multi Latent et Snapback (restaure les pixels non modifiés). Text encoder Qwen3-VL-8B : mêmes fichiers (sha256) que Qwen Image 2.1, dans text_encoders/qwen_image_2.1/ ; VAE FLUX.2 partagé (flux2-vae). int8 : GPU 24 Go ; bf16 : 80 Go. Licence Ideogram 4.6 non commerciale.",
-      "size": {"int8": "20,1 Go", "bf16": "37,3 Go"},
+      "description": "Ideogram 4.6 dev (ideogram-ai/Ideogram-4.6-dev-Comfy, en preview : dépôt Hugging Face restreint, demander l'accès et définir HF_TOKEN) : texte vers image et édition d'image en 12 steps (Ideogram 4 Scheduler, profil 4.6). Templates officiels ComfyUI : Magic Prompt (Qwen3-VL-8B + LoRA magic prompt) qui réécrit le prompt en légende, désactivable pour envoyer le texte tel quel ; édition avec Reference Multi Latent et Snapback (restaure les pixels non modifiés), images recadrées et mises à 2 MP avec les nodes AusBoss, LoRA Realism Engine (RazzzHF, CC BY 4.0) contournée, à activer pour plus de réalisme. Text encoder Qwen3-VL-8B : mêmes fichiers (sha256) que Qwen Image 2.1, dans text_encoders/qwen_image_2.1/ ; VAE FLUX.2 partagé (flux2-vae). int8 : GPU 24 Go ; bf16 : 80 Go. Licence Ideogram 4.6 non commerciale.",
+      "size": {"int8": "21,2 Go", "bf16": "38,4 Go"},
       "extends": ["comfyui-common", "flux2-vae"],
       "variants": ["int8", "bf16"],
       "default_variant": "int8",
@@ -804,12 +804,16 @@
         {"variant": "int8", "type": "diffusion_models/ideogram4.6", "hf": "ideogram-ai/Ideogram-4.6-dev-Comfy", "file": "diffusion_models/ideogram_4.6_int8_convrot.safetensors", "size": 9588217306, "sha256": "065b12b2ccd96cf7a79a89d8bb8bd932e7fd756b24ed249c980d1a712042d5af"},
         {"variant": "bf16", "type": "diffusion_models/ideogram4.6", "hf": "ideogram-ai/Ideogram-4.6-dev-Comfy", "file": "diffusion_models/ideogram_4.6_bf16.safetensors", "size": 18563372656, "sha256": "33efa1039530cd9e1545fd8d169e11c2d68dcac6988f447b2f4be53cf7b30d29"},
         {"type": "loras/ideogram4.6", "hf": "ideogram-ai/Ideogram-4.6-dev-Comfy", "file": "loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors", "size": 840052936, "sha256": "6619532aa6cd3ee869a5efeb7f808b35fbdf48c0e96e52bcba24fdcedf2670c0"},
+        {"type": "loras/ideogram4.6/razzzhf", "hf": "RazzzHF/Realism_Engine_Ideogram_4.6", "file": "Realism_Engine_Ideogram_4_6_V1.safetensors", "size": 1123105192, "sha256": "47073fc566c27eb0863fc0efa1298f517e4fbbad78886de1d2495495c5685502"},
         {"variant": "int8", "type": "text_encoders/qwen_image_2.1", "hf": "Comfy-Org/Qwen-Image-2.1", "file": "text_encoders/qwen3vl_8b_int8_convrot.safetensors", "size": 9350798360, "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f"},
         {"variant": "bf16", "type": "text_encoders/qwen_image_2.1", "hf": "Comfy-Org/Qwen-Image-2.1", "file": "text_encoders/qwen3vl_8b_bf16.safetensors", "size": 17534334616, "sha256": "68bdc82bc1b66851162ae656225e7e2068166b603db19bd5d5a3b90eb12669a9"}
       ],
+      "custom_nodes": [
+        {"git": "https://github.com/ausboss/ComfyUI-AusBoss.git"}
+      ],
       "workflows": [
         {"github": "jdelahayes/comfyui-profiles-repo", "file": "ideogram/image_ideogram_4_6_text_to_image.json", "size": 32198},
-        {"github": "jdelahayes/comfyui-profiles-repo", "file": "ideogram/image_ideogram_4_6_image_edit.json", "size": 38036}
+        {"github": "jdelahayes/comfyui-profiles-repo", "file": "ideogram/image_ideogram_4_6_image_edit.json", "size": 45758}
       ]
     },
 
